@@ -1,3 +1,5 @@
+**Admin**: Admin user for one instance. The admin can create new users for this instance and access/edit all content in it.
+
 **Dashboard**: starting page for CMS users.
 
 **Extras**: Are additional content for the front end (apps), which is activated with settings in the CMS.
