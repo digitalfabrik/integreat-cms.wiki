@@ -2,6 +2,8 @@
 
 **Dashboard**: starting page for CMS users.
 
+**Entity**: A single instance of page, location, event, etc.
+
 **Extras**: Are additional content for the front end (apps), which is activated with settings in the CMS.
 
 **Site**: Each site (instance) has its own content (previously _blog_). Users are granted access to one or more instances. One instance has at least one _admin_ (previously _Verwalter_).
