@@ -1,8 +1,12 @@
 **Admin**: Admin user for one instance. The admin can create new users for this instance and access/edit all content in it.
 
+**City**: Each site (instance) has its own content (previously _blog_). Users are granted access to one or more instances. One instance has at least one _admin_ (previously _Verwalter_).
+
 **Dashboard**: starting page for CMS users.
 
-**Entity**: A single instance of page, location, event, etc.
+**Entity (or Model)**: A single instance of page, location, event, etc.
+
+**Event**: A set of location, time, and description
 
 **Extras**: Are additional content for the front end (apps), which is activated with settings in the CMS.
 
@@ -10,6 +14,6 @@
 
 **POI (Point of Interest)**: A set of coordinates, title, and further details.
 
-**City**: Each site (instance) has its own content (previously _blog_). Users are granted access to one or more instances. One instance has at least one _admin_ (previously _Verwalter_).
+**Notification**: A short message with important updates for end users. It can be sent with Firebase Cloud Messaging and is additionally available on an API endpoint.
 
 **Superadmin**: users that have access to the Django backend and can access and change all data.
