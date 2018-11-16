@@ -18,4 +18,6 @@
 
 **Notification**: A short message with important updates for end users. It can be sent with Firebase Cloud Messaging and is additionally available on an API endpoint.
 
+**Slug**: Unique identifier of a page that is also the last part of the URL path.
+
 **Superadmin**: users that have access to the Django backend and can access and change all data.
