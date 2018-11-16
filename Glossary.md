@@ -12,6 +12,8 @@
 
 **Page**: A page that contains text about a specific topic and is displayed on a UI to end-users. Pages can have translations into other languages.
 
+**Page-Meta**: Meta information about a page, like ID, permalinks, available languages, parents, children.
+
 **POI (Point of Interest)**: A set of coordinates, title, and further details.
 
 **Notification**: A short message with important updates for end users. It can be sent with Firebase Cloud Messaging and is additionally available on an API endpoint.
