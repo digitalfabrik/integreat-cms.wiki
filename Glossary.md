@@ -21,3 +21,5 @@
 **Slug**: Unique identifier of a page that is also the last part of the URL path.
 
 **Superadmin**: users that have access to the Django backend and can access and change all data.
+
+**URL-schema**: api.integreat.app/[city]/[language]/[slug], cms.integreat.app.de/[city]/[language]/, web.integreat.app/[city]/[language]/[slug]
