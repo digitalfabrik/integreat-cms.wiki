@@ -22,4 +22,4 @@ Write as "Script path:" "pylint" and as Parameters: "cms backend api"
 1.3 Installing requirements
 Open the terminal tab in Pycharm  and execute the following command "pip3 install -r requirements.txt"
 
-1. Configuring VSCode (Following asap)
+2. Configuring VSCode (Following asap)
