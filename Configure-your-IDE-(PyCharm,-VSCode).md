@@ -14,15 +14,13 @@ Requirements:
     Alternatively:
     Press Shift+Alt+F10, then press 0.
 
-In the Run/Debug Configuration dialog: 
+   In the Run/Debug Configuration dialog: 
 Click "+"-icon or press Alt+Insert. The list shows the default run/debug configurations. Select "Python" configuration type. 
 
-In the Configuration-Tab:
+   In the Configuration-Tab:
  Write as "Script path:" "pylint" and as Parameters: "cms backend api"
 
+ 1.3 Installing requirements
+   Open the terminal tab in Pycharm  and execute the following command "pip3 install -r requirements.txt"
 
-
-
-
-
-1. Configuring VSCode
+1. Configuring VSCode (Following asap)
