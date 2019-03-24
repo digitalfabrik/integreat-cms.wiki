@@ -1,7 +1,7 @@
 Short explanation for IDE (PyCharm and VSCode) configuration:
 
 Requirements:
-- Python >3.6
+- Python >= 3.6
 
 1. Configuring PyCharm 
 1.1 Defining "backend"-folder as documentroot-folder:
