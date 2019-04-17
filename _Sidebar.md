@@ -1,4 +1,6 @@
-(![INTEGREAT - Great Integration](https://raw.githubusercontent.com/Integreat/cms-django/develop/backend/cms/static/images/integreat-logo.png)
+![INTEGREAT - Great Integration](https://raw.githubusercontent.com/Integreat/cms-django/develop/backend/cms/static/images/integreat-logo.png)
+
+#Django CMS Wiki
 
   * [Home](./Home)
   * Usage

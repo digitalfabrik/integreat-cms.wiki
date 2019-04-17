@@ -2,7 +2,7 @@
   "menu": {
     "item": "{{#levelRepeat}}  {{/levelRepeat}}* [{{{title}}}]({{{link}}})\n",
     "category": "{{#levelRepeat}}  {{/levelRepeat}}* {{#link}}[{{{title}}}]({{{link}}}){{/link}}{{^link}}{{{title}}}{{/link}}\n{{{subitems}}}",
-    "category-1": "![INTEGREAT - Great Integration](https://raw.githubusercontent.com/Integreat/cms-django/develop/backend/cms/static/images/integreat-logo.png)\n\nDjango CMS Wiki\n\n{{{subitems}}}\n"
+    "category-1": "![INTEGREAT - Great Integration](https://raw.githubusercontent.com/Integreat/cms-django/develop/backend/cms/static/images/integreat-logo.png)\n\n#Django CMS Wiki\n\n{{{subitems}}}\n"
   },
   "rules": {
     "exclude": [],
