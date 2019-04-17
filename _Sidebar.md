@@ -7,8 +7,8 @@
     * [Set Up](./Usage%3A-Set-Up)
   * Dev Guide
     * [IDE Configuration](./Dev-Guide%3A-IDE-Configuration)
-    * [Internationalization (i18n)](./Dev-Guide%3A-Internationalization-(i18n))
     * [Multi‐Region‐Support](./Dev-Guide%3A-Multi‐Region‐Support)
+    * [Internationalization](./Dev-Guide%3A-Internationalization)
   * Resources
     * [Glossary](./Resources%3A-Glossary)
 

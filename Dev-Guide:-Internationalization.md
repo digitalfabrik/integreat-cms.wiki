@@ -1,4 +1,4 @@
-# Backend internationalization
+# Backend internationalization (i18n)
 
 ## Harcoded Strings
 Whenever you use hardcoded strings, use english text and encapsulate it with a translation function.
